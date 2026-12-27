@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>PlugDock 02</title><item>
+<title>PlugDock 02 0.2.1</title>
+<sparkle:version>21</sparkle:version><sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<enclosure url="https://github.com/batin-theplug/plugdock-releases/releases/download/v0.2.1/PlugDock-02-0.2.1.zip" type="application/octet-stream" sparkle:edSignature="GFQhJ5RBPNZ4YtGLtwVK6I2cm62T7tp9S4lZssYykyIpidJeGFAcohkXEc2nHL4RwJYzzh5xcp/piYu2qkn7Bw==" length="3831358"/>
+</item></channel></rss>
